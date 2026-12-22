@@ -1,0 +1,13 @@
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "College Event Registration Application - MT2 Lab Exam (Set G)",
+  "main": "expressApp.js",
+  "type": "module",
+  "scripts": {
+    "start": "node expressApp.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
